@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clinic Appointment Booking</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <header class="topbar">
+        <a class="brand" href="/">
+            <span class="brand-icon">+</span>
+            ClinicCare
+        </a>
+        <nav>
+            <a href="#doctors">Лікарі</a>
+            <a href="#booking">Записатися</a>
+            <a href="#my-appointments">Мої записи</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">CLINIC APPOINTMENT BOOKING</p>
+                <h1>Турбота про здоров’я починається з простого запису</h1>
+                <p class="hero-description">
+                    Оберіть лікаря, зручний час і запишіться на прийом онлайн.
+                </p>
+                <a class="primary-button" href="#booking">Записатися на прийом</a>
+            </div>
+            <div class="hero-symbol" aria-hidden="true">✚</div>
+        </section>
+
+        <section class="section" id="doctors">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">НАША КОМАНДА</p>
+                    <h2>Наші лікарі</h2>
+                </div>
+                <p class="section-note">Оберіть спеціаліста для консультації</p>
+            </div>
+            <div id="doctors-list" class="doctors-grid">
+                <p class="loading">Завантаження лікарів...</p>
+            </div>
+        </section>
+
+        <section class="booking-section" id="booking">
+            <div class="booking-intro">
+                <p class="eyebrow">ONLINE BOOKING</p>
+                <h2>Запишіться на прийом</h2>
+                <p>Заповніть форму, щоб створити запис до обраного лікаря.</p>
+                <div class="booking-note">
+                    <span>✓</span>
+                    Після підтвердження запис з’явиться у вашому списку.
+                </div>
+            </div>
+
+            <form id="booking-form" class="booking-form">
+                <h3>Новий пацієнт</h3>
+                <p>Якщо вас ще немає у списку, спочатку зареєструйтеся.</p>
+
+                <label for="new-patient-name">Ім’я та прізвище</label>
+                <input
+                    type="text"
+                    id="new-patient-name"
+                    placeholder="Наприклад, Яна Депутат"
+                    maxlength="100"
+                >
+
+                <label for="new-patient-phone">Номер телефону</label>
+                <input
+                    type="tel"
+                    id="new-patient-phone"
+                    placeholder="+380XXXXXXXXX"
+                    maxlength="20"
+                >
+
+                <button
+                    class="primary-button submit-button"
+                    type="button"
+                    id="register-patient-button"
+                >
+                    Зареєструватися
+                </button>
+
+                <p id="registration-message" class="form-message" role="status"></p>
+
+                <hr>
+
+                <label for="patient-select">Або виберіть наявного пацієнта</label>
+                <select id="patient-select" required>
+                    <option value="">Завантаження пацієнтів...</option>
+                </select>
+
+                <label for="doctor-select">Лікар</label>
+                <select id="doctor-select" required>
+                    <option value="">Оберіть лікаря</option>
+                </select>
+
+                <label for="appointment-date">Дата та час прийому</label>
+                <input
+                    type="datetime-local"
+                    id="appointment-date"
+                    required
+                >
+
+                <button class="primary-button submit-button" type="submit">
+                    Підтвердити запис
+                </button>
+
+                <p id="booking-message" class="form-message" role="status"></p>
+            </form>
+        </section>
+
+        <section class="section appointments-section" id="my-appointments">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">YOUR VISITS</p>
+                    <h2>Мої записи</h2>
+                </div>
+                <div class="patient-filter">
+                    <label for="appointments-patient">Пацієнт:</label>
+                    <select id="appointments-patient">
+                        <option value="">Оберіть пацієнта</option>
+                    </select>
+                </div>
+            </div>
+
+            <div id="appointments-list" class="appointments-list">
+                <p class="empty-state">Оберіть пацієнта, щоб переглянути записи.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>ClinicCare — Clinic Appointment Booking</p>
+        <p>Навчальний проєкт · 2026</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>

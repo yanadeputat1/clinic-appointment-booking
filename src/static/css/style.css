@@ -1,0 +1,475 @@
+:root {
+    --navy: #183b56;
+    --blue: #2878a8;
+    --blue-light: #eaf4f9;
+    --background: #f7fafc;
+    --text: #263746;
+    --muted: #718096;
+    --white: #ffffff;
+    --border: #e1e9ef;
+    --green: #23845b;
+    --red: #bd4545;
+    --shadow: 0 12px 35px rgba(24, 59, 86, 0.08);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: var(--background);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.6;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.topbar {
+    min-height: 72px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--white);
+    border-bottom: 1px solid var(--border);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--navy);
+    font-size: 21px;
+    font-weight: 750;
+}
+
+.brand-icon {
+    width: 34px;
+    height: 34px;
+    display: grid;
+    place-items: center;
+    border-radius: 10px;
+    background: var(--blue);
+    color: white;
+    font-size: 26px;
+    line-height: 1;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+    color: #536779;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: var(--blue);
+}
+
+main {
+    width: min(1120px, 88%);
+    margin: 0 auto;
+}
+
+.hero {
+    min-height: 370px;
+    margin: 38px 0 65px;
+    padding: 55px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    overflow: hidden;
+    border-radius: 24px;
+    background: linear-gradient(120deg, #eaf4f9, #dcecf5);
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.eyebrow {
+    margin: 0 0 10px;
+    color: var(--blue);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+h1, h2, h3, p {
+    margin-top: 0;
+}
+
+h1 {
+    max-width: 620px;
+    margin-bottom: 16px;
+    color: var(--navy);
+    font-size: clamp(32px, 4vw, 48px);
+    line-height: 1.15;
+}
+
+.hero-description {
+    max-width: 510px;
+    margin-bottom: 27px;
+    color: #607789;
+}
+
+.hero-symbol {
+    width: 190px;
+    height: 190px;
+    flex: 0 0 190px;
+    display: grid;
+    place-items: center;
+    border: 20px solid rgba(40, 120, 168, 0.12);
+    border-radius: 50%;
+    color: var(--blue);
+    font-size: 105px;
+    font-weight: 300;
+}
+
+.primary-button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 46px;
+    padding: 11px 22px;
+    border: 0;
+    border-radius: 10px;
+    background: var(--blue);
+    color: white;
+    font: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.primary-button:hover {
+    background: var(--navy);
+    transform: translateY(-1px);
+}
+
+.section {
+    margin-bottom: 70px;
+}
+
+.section-heading {
+    margin-bottom: 25px;
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+h2 {
+    margin-bottom: 0;
+    color: var(--navy);
+    font-size: 30px;
+    line-height: 1.2;
+}
+
+.section-note {
+    margin-bottom: 4px;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.doctors-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.doctor-card {
+    padding: 24px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    background: var(--white);
+    box-shadow: var(--shadow);
+}
+
+.doctor-avatar {
+    width: 62px;
+    height: 62px;
+    flex: 0 0 62px;
+    display: grid;
+    place-items: center;
+    border-radius: 18px;
+    background: var(--blue-light);
+    color: var(--blue);
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.doctor-card h3 {
+    margin-bottom: 4px;
+    color: var(--navy);
+    font-size: 17px;
+}
+
+.doctor-card p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.booking-section {
+    margin-bottom: 75px;
+    padding: 42px;
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 55px;
+    border-radius: 22px;
+    background: var(--navy);
+    color: white;
+}
+
+.booking-intro h2 {
+    margin-bottom: 15px;
+    color: white;
+}
+
+.booking-intro > p:not(.eyebrow) {
+    color: #c3d4df;
+}
+
+.booking-note {
+    margin-top: 28px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #d7e8ef;
+    font-size: 13px;
+}
+
+.booking-note span {
+    color: #75d6ae;
+    font-size: 20px;
+}
+
+.booking-form {
+    padding: 26px;
+    border-radius: 16px;
+    background: white;
+    color: var(--text);
+}
+
+.booking-form label,
+.patient-filter label {
+    display: block;
+    margin: 0 0 7px;
+    color: #42586a;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.booking-form input,
+.booking-form select,
+.patient-filter select {
+    width: 100%;
+    min-height: 44px;
+    margin-bottom: 17px;
+    padding: 9px 12px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    background: white;
+    color: var(--text);
+    font: inherit;
+    font-size: 14px;
+}
+
+.booking-form input:focus,
+.booking-form select:focus,
+.patient-filter select:focus {
+    outline: 2px solid #a9d2e8;
+    border-color: var(--blue);
+}
+
+.submit-button {
+    width: 100%;
+}
+
+.form-message {
+    min-height: 22px;
+    margin: 12px 0 0;
+    font-size: 13px;
+}
+
+.form-message.success {
+    color: var(--green);
+}
+
+.form-message.error {
+    color: var(--red);
+}
+
+.patient-filter {
+    width: 230px;
+}
+
+.patient-filter select {
+    margin-bottom: 0;
+}
+
+.appointments-list {
+    display: grid;
+    gap: 13px;
+}
+
+.appointment-card {
+    padding: 20px 22px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    background: white;
+}
+
+.appointment-card h3 {
+    margin-bottom: 5px;
+    color: var(--navy);
+    font-size: 16px;
+}
+
+.appointment-card p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.appointment-meta {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.status {
+    padding: 5px 10px;
+    border-radius: 20px;
+    background: #e8f5ee;
+    color: var(--green);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.status.cancelled {
+    background: #fceeee;
+    color: var(--red);
+}
+
+.status.completed {
+    background: #edf1f5;
+    color: #64748b;
+}
+
+.cancel-button {
+    padding: 8px 12px;
+    border: 1px solid #edcaca;
+    border-radius: 8px;
+    background: white;
+    color: var(--red);
+    font: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.cancel-button:hover {
+    background: #fff3f3;
+}
+
+.empty-state,
+.loading {
+    padding: 25px;
+    border: 1px dashed #cbd8e1;
+    border-radius: 12px;
+    color: var(--muted);
+    text-align: center;
+}
+
+footer {
+    padding: 25px 6%;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    background: white;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+footer p {
+    margin: 0;
+}
+
+@media (max-width: 750px) {
+    .topbar {
+        padding: 15px 6%;
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav {
+        width: 100%;
+        flex-wrap: wrap;
+        gap: 15px;
+        font-size: 12px;
+    }
+
+    main {
+        width: 90%;
+    }
+
+    .hero {
+        min-height: auto;
+        margin-top: 22px;
+        padding: 35px 7%;
+    }
+
+    .hero-symbol {
+        display: none;
+    }
+
+    .doctors-grid,
+    .booking-section {
+        grid-template-columns: 1fr;
+    }
+
+    .booking-section {
+        padding: 25px;
+        gap: 20px;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .patient-filter {
+        width: 100%;
+    }
+
+    .appointment-card,
+    .appointment-meta {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    footer {
+        flex-direction: column;
+    }
+}

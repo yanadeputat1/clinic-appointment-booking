@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
+
+# Test cache
+.pytest_cache/
+
+# Local database
+data/*.sqlite3
+data/*.db
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
